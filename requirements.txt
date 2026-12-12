@@ -1,0 +1,19 @@
+# Python 3.10 or 3.11; versions match the locally verified mathematical protocol.
+torch==2.1.0
+torchvision==0.16.0
+torchmetrics==1.8.2
+pyiqa==0.1.14.1
+# Explicit transitive pins match the tested pyiqa/Alex evaluation environment.
+timm==1.0.20
+huggingface-hub==0.35.3
+einops==0.4.0
+transformers==4.37.2
+numpy==1.26.4
+scipy==1.15.3
+# pyiqa requires the headless distribution. Keep one cv2 wheel; 4.11 supports
+# NumPy1.26, whereas OpenCV4.12 wheels require NumPy>=2 on Python3.10/3.11.
+opencv-python-headless==4.11.0.86
+Pillow==12.0.0
+tqdm==4.67.1
+PyYAML==6.0
+pytest==8.4.2

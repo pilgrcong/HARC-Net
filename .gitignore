@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.pytest_cache/
+runs/
+data/
+assets/
+logs/
+.vscode/
+.DS_Store
